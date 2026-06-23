@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<testsuite failures="1" name="features/user.feature" skipped="0" tests="1" time="0.62122">
+  <testcase classname="features.user" name="Get User Details" time="0.62122">
+    <failure message="status code was: 401, expected: 200,"/>
+  </testcase>
+  
+</testsuite>
